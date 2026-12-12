@@ -1,0 +1,32 @@
+section.wrap.folio{padding-top:30px;padding-bottom:4px}
+section.wrap.feature{padding-top:20px}
+.folio h2{font-size:.76rem;margin-bottom:12px}
+.featured-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.folio-card{display:block;color:var(--fg);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+a.folio-card:hover{border-color:var(--accent)}
+a.folio-card:focus-visible,.folio-links a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.folio-art{height:136px;display:grid;place-items:center}
+.folio-art img{display:block;max-height:85%;width:auto;object-fit:contain}
+.thinkery-art{background:#e6f7f1}
+.wording-art{background:#f6edda}
+.folio-copy{padding:17px 19px}
+.folio-copy h3{font-size:1.3rem;line-height:1.2;letter-spacing:-.015em;margin:0 0 6px}
+.folio-copy p{font-size:.89rem;color:var(--muted);margin:0;line-height:1.45}
+.project-tag{display:block;font-size:.65rem;text-transform:uppercase;letter-spacing:.11em;color:var(--muted);font-weight:700;margin-bottom:4px}
+.project-link{display:block;font-size:.8rem;margin-top:9px;color:var(--accent);font-weight:600}
+.music-card{display:grid;grid-template-columns:116px minmax(0,1fr);align-items:center}
+.music-art{padding:14px 0 14px 14px}
+.music-art img{display:block;width:100%;height:auto;border-radius:9px}
+.folio-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:7px}
+.folio-links a{display:flex;min-height:44px;align-items:center;gap:5px;font-size:.79rem;font-weight:650;padding:0 11px;background:var(--bg);border:1px solid var(--line);border-radius:7px;text-decoration:none}
+.folio-links a:hover{text-decoration:underline}
+.folio-mini{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;min-height:108px;padding:12px}
+.folio-mini .folio-copy{padding:0 0 0 13px}
+.folio-mini h3{font-size:1.08rem;margin-bottom:4px}
+.folio-mini .project-link{margin-top:3px}
+.folio-mini-mark{display:grid;place-items:center;height:58px;border-radius:9px;font-weight:750;letter-spacing:-.05em}
+.family-mark{background:#e4efe5;color:#24452d;font-family:Georgia,serif}
+.free2z-mark{background:#e8eaf1;color:#303b5f;font-size:.86rem}
+@media(max-width:540px){.featured-grid{grid-template-columns:1fr}.feature .folio-card{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:stretch}.feature .folio-art{height:auto;min-height:112px}.feature .folio-art img{max-width:73%;max-height:78px}.folio-copy{padding:15px 14px}.folio-copy h3{font-size:1.15rem}.music-card{grid-template-columns:83px minmax(0,1fr)}.music-art{padding-left:11px}.folio-links{gap:5px}.folio-links a{padding:0 7px}.small-grid{gap:8px}.folio-mini{min-height:84px}}
+
+.quote-credit{display:block;margin-top:4px;font-size:.81rem;font-style:normal}

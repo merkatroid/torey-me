@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Thinkery"><title>Thinkery</title>
+<rect width="256" height="256" rx="56" fill="#ECFDF9"/>
+<path stroke="#0F3D3E" stroke-width="12" stroke-linecap="round" fill="none" d="M52 52L76 114 M100 52L76 114 M156 52L180 114 M204 52L180 114 M76 114L128 190 M180 114L128 190"/>
+<circle cx="52" cy="52" r="12" fill="#14B8A6"/>
+<circle cx="100" cy="52" r="12" fill="#14B8A6"/>
+<circle cx="156" cy="52" r="12" fill="#F97362"/>
+<circle cx="204" cy="52" r="12" fill="#14B8A6"/>
+<circle cx="76" cy="114" r="15" fill="#14B8A6"/>
+<circle cx="180" cy="114" r="15" fill="#14B8A6"/>
+<circle cx="128" cy="190" r="17" fill="#0F3D3E"/>
+</svg>
